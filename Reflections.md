@@ -1,2 +1,2 @@
 ## Reflections for labs
-* [[ Journal week 2 ]]
+* [[ Journal for week 2 ]]
