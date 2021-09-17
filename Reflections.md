@@ -1,2 +1,2 @@
 ## Reflections for labs
-* [[ Journal for week 2 ]]
+* [[ Reflection for Port Scanning lab ]]
