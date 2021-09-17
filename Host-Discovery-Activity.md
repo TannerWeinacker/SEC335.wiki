@@ -8,4 +8,4 @@
 * When running the script you can do "bash range_scan.sh > sweep.txt
 * using the > (learn name for this) allows you to dump the output into a txt file or any file of your choosing
 ## Reflection
-* [[ ]]
+* [[ Reflection for ping sweep activity ]]
