@@ -2,5 +2,6 @@
 
 ## Reflection
 * [[ Reflection for ping sweep activity ]]
+* [[ Reflection for Port Scanning lab ]]
 ## Lab
 * [[ Port Scanning Lab ]] 
