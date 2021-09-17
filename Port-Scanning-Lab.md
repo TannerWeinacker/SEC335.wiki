@@ -10,4 +10,6 @@
 * Powercfg -list
 * Powercfg /setactive 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c
 * Powercfg -list
+### Enabling print and file sharing through powershell
+* Netsh advfirewall firewall set rule group="File and Printer Sharing" new enable=Yes
 
