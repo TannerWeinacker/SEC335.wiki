@@ -5,3 +5,5 @@
 * [[ Reflection for Port Scanning lab ]]
 ## Lab
 * [[ Port Scanning Lab ]] 
+##
+* [[ Host Discovery Activity ]]
