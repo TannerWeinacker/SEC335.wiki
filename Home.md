@@ -7,3 +7,5 @@ Welcome to the SEC335 wiki!
 * [[Journal for Week 2]]
 ## Week 3
 * [[Journal for Week 3]]
+## Week 4
+* [[Journal for Week 4]]
