@@ -1,3 +1,6 @@
 ## Reflection for DNS enumeration
 For this week, we had to start off by creating a script that allowed a user to enter in the network prefix and the port that they would like to scan. Once the network prefix and port number were entered the script would scan through the address from .1 - .254 using the port number and would output the addresses that are open using that port. The script is listed below as portscanner.sh. I also added a few more lines to create error checking. While the script does not check for every error, it does check to see if the input is empty or not before running through the rest of the script.
 [portscanner.sh](https://github.com/TannerWeinacker/SEC335/blob/f8591d605ba3006e1fc8dfc9486903bb3ece9691/week3/portscanner.sh)
+
+## DNS resolver
+Next in the lab we had to create a script that would take both a network prefix and a DNS server as input, and then do an nslookup to output the result of the name and PTR. The script that was created is listed as dnsresolver:[dnsresolver](https://github.com/TannerWeinacker/SEC335/blob/f8591d605ba3006e1fc8dfc9486903bb3ece9691/week3/dns-resolver.sh)
