@@ -4,3 +4,7 @@ For this week, we had to start off by creating a script that allowed a user to e
 
 ## DNS resolver
 Next in the lab we had to create a script that would take both a network prefix and a DNS server as input, and then do an nslookup to output the result of the name and PTR. The script that was created is listed as dnsresolver:[dnsresolver](https://github.com/TannerWeinacker/SEC335/blob/f8591d605ba3006e1fc8dfc9486903bb3ece9691/week3/dns-resolver.sh)
+
+## Messing around with cut and grep
+Lastly we were instructed to grep and cut from the output of one liners or text files to make the information more readily available. For example, we were looking at a DNS server and only wanted to get the output of the PTR and the Address associated with it. To do this I ran this commend: 'sudo nmap 10.0.5.0-24 --dns-server 10.0.5.22 | grep "local" | cut -d " " -f5-6".
+In this example I did a grep for "local" because that was a common word in every PTR that we wanted, I also did a cut -d (cut -d is a cut looking for a delimiter) " ". This was looking for any empty space to cut and then, I put in -f5-6 which made it so the cut only cut the specific spacing.
