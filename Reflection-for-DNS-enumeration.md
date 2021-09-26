@@ -1,5 +1,4 @@
 ## Reflection for DNS enumeration
 
 
-
-[[ week3/portscanner.sh ]]
+[Portscanner](week3/portscanner.sh)
