@@ -9,3 +9,5 @@ Welcome to the SEC335 wiki!
 * [[Journal for Week 3]]
 ## Week 4
 * [[Journal for Week 4]]
+## Week 5
+* [[Journal for Week 5]]
