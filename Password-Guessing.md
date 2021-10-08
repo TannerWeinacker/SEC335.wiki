@@ -7,5 +7,6 @@
 * hydra -l username -P filelocation 10.0.5.21 -t 4 http-get
 ### Medusa
 ### ncrack
+* ncrack --user username -P filelocation -T 3 ipaddress:port
 ## Reflection
 * [[ Reflection ]]
