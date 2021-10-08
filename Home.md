@@ -12,4 +12,4 @@ Welcome to the SEC335 wiki!
 ## Week 5
 * [[Journal for Week 5]]
 ## Week 6
-* [[Password Cracking]]
+* [[Password Guessing]]
