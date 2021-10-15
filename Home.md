@@ -13,3 +13,7 @@ Welcome to the SEC335 wiki!
 * [[Journal for Week 5]]
 ## Week 6
 * [[Password Guessing]]
+## Week 7
+* [[Password Cracking]]
+## Week 8
+* [[ Home Pentesting ]]
