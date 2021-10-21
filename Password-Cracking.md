@@ -10,5 +10,6 @@
 * [Useful Link for jtr](https://www.kali.org/tools/john/)
 ### cracking with hashcat
 * Format to use hashcat -m _Hashing algorithm_ -a 0 -o _Output file_ _hash file_ _Dictionary_
-
+# Reflection
+* [[ Password Cracking Reflection ]]
 
