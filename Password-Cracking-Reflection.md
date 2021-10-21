@@ -5,7 +5,7 @@
 * Salt is a unique string of characters added to a hash when created so that the hash that is produced is unique. 
 ### Where to find salt
 * The salt string is found after the second $ in /etc/shadow, the first $ shows the hashing algorithm used for the password
-![Salt](Salt_and_hash.PNG)
+![Salt](https://github.com/TannerWeinacker/SEC335/blob/9867d3bb91842530c8e6e55944662f97a6d83ec6/Salt_and_hash.PNG)
 ## Hashing Algorithms
 [Hash Cheatsheet](https://linuxize.com/post/etc-shadow-file/)
 ## Hashcat
