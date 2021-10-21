@@ -3,5 +3,5 @@
 * [[ Reflection for DNS enumeration ]]
 * [[ Reflection for  ]]
 * [[ Exploiting Cupcake Reflection ]]
-* [[ Password Guessing ]]
-* [[ Password Cracking ]]
+* [[ Password Guessing Reflection ]]
+* [[ Password Cracking Reflection ]]
