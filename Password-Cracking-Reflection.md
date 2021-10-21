@@ -6,6 +6,7 @@
 ### Where to find salt
 * The salt string is found after the second $ in /etc/shadow, the first $ shows the hashing algorithm used for the password
 ## Hashing Algorithms
+[Hash Cheatsheet](https://linuxize.com/post/etc-shadow-file/)
 ## Hashcat
 * Hashcat can be used to decrypt hashed passwords by using the hashed file and comparing it to a dictionary to find a common ground
 ## John the Ripper
