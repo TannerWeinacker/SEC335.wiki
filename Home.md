@@ -17,3 +17,4 @@ Welcome to the SEC335 wiki!
 * [[Password Cracking]]
 ## Week 8
 * [[ Home Pentesting ]]
+* [[ Exploiting Pippin ]]
