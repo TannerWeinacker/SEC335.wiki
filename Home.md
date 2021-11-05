@@ -18,3 +18,6 @@ Welcome to the SEC335 wiki!
 ## Week 8
 * [[ Home Pentesting ]]
 * [[ Exploiting Pippin ]]
+## Week 9
+* [[ Weevely ]]
+* [[ Reverse Shells]]
