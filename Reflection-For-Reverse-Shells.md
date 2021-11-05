@@ -1,0 +1,2 @@
+## Reflection
+* In this weeks lab we learned a lot, from what a reserve shell is, to how to create one on Kali and Windows. Some important notes are going to be the difference between a simple one line command using bash vs using a php or a python script to create the same affect. Go back and look at things like the syntax and figure out why it is written the way it is.
