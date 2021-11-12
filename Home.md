@@ -23,3 +23,5 @@ Welcome to the SEC335 wiki!
 * [[ Reverse Shells]]
 ## Week 10
 * [[ Exploiting Gloin ]]
+## Week 10
+* [[ Linux Permissions ]]
