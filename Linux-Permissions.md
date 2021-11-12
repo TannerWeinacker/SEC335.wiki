@@ -8,3 +8,5 @@
 * chgrp (new owner) filename
 ## Using Find
 * find / -perm -4000 -maxdepth 5 2>/dev/null
+## Using find to search for a specific type
+* find /etc/ -perm -o+w -type f 2>/dev/null
