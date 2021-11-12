@@ -6,3 +6,5 @@
 * chown (new owner) filename
 ## How to change group
 * chgrp (new owner) filename
+## Using Find
+* find / -perm -4000 -maxdepth 5 2>/dev/null
