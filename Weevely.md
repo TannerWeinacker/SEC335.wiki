@@ -1,3 +1,6 @@
+## Generating a weevely file
+* weevely generate _Password_ _filename_
+## Next you will want to upload this file to the device you are attacking 
 ## Using PHP scripts to find confidential information
 * In this weeks lab we looked at the tool weevely
 * To use weevely run this command: weevely http://IPaddress/upload/filename.php
