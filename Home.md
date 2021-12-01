@@ -26,3 +26,5 @@ Welcome to the SEC335 wiki!
 ## Week 11
 * [[ Linux Permissions ]]
 * [[ Exploiting Nancurunir Reflection ]]
+## Week 12
+* [[ Metasploit Framework ]]
