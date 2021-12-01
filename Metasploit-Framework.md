@@ -10,5 +10,10 @@
 ### Setting options for the exploit
 * Use the _set *OPTION*_
 * Example for setting options below
-
+![Exploit_Settings](https://github.com/TannerWeinacker/SEC335/blob/e2956b617755ca1ecff7f17f35cf2ec88431fe6d/exploit_set_options.PNG)
+### To run an exploit
+* Use the command _exploit_ or _run_
+### To open a shell
+* _shell_
+#### To get a more interactive shell _python -c 'import pty; pty.spawn("/bin/bash")'_
 
