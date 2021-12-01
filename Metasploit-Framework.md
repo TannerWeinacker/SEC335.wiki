@@ -15,5 +15,6 @@
 * Use the command _exploit_ or _run_
 ### To open a shell
 * _shell_
-#### To get a more interactive shell _python -c 'import pty; pty.spawn("/bin/bash")'_
+#### To get a more interactive shell
+* _python -c 'import pty; pty.spawn("/bin/bash")'_
 
