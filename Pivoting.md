@@ -5,6 +5,7 @@
 * The command you will want to use is _ssh -N -L 9000:10.0.5.32:22 samwise@10.0.5.23_
 * -N is used to specify not to remote execute the code
 * -L is used to bind the port 
+![Single Port Forwarding](https://github.com/TannerWeinacker/SEC335/blob/5353d672cf81d08643be9c74bdc307878b835606/single_port_forwarding.PNG)
 ## Configuring Foxy Proxy
 * First install foxy proxy by looking for a firefox extension
 * Once installed, click on fireproxy and go to the option
