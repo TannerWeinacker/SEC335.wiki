@@ -28,3 +28,5 @@ Welcome to the SEC335 wiki!
 * [[ Exploiting Nancurunir Reflection ]]
 ## Week 12
 * [[ Metasploit Framework ]]
+## Week 13
+* [[ Pivoting ]]
